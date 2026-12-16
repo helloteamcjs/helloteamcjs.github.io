@@ -36,8 +36,6 @@ export const WORKS_DATA = {
             2023
             《monolog》,
             벗이 미술관, 용인.
-            《kill time trash》 (비디오 아트 상영회),
-            wess, 서울.
 
             2021
             《concept 2021》,
