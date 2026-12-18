@@ -22,7 +22,7 @@ export const WORKS_DATA = {
             가천대학교, 성남,
             시각디자인과 학사.`,
         exhibition: `2026
-            《CODE UP》
+            《code up》
             서울과학기술대학교 목산 갤러리, 서울.
             
             2025
@@ -158,7 +158,7 @@ export const WORKS_DATA = {
     ],
     graphic: [
         { src: "images/graphic/calendar.webp", caption: "2027 calendar, 2026." },
-        { src: "images/graphic/codeup.gif", caption: "《CODE UP》, 2026." },
+        { src: "images/graphic/codeup.gif", caption: "《code up》, 2026." },
         { src: "images/graphic/openschool.gif", caption: "《서울과학기술대학교 오픈스쿨》, 2026." },
         { src: "images/graphic/htsaw.gif", caption: "《전시하는 법》, 2026." },
         { src: "images/graphic/sds.webp", caption: "《salon de séochon》, 2026." },
@@ -169,13 +169,13 @@ export const WORKS_DATA = {
         { src: "images/graphic/circlelovestriangle.webp", caption: "circle loves triangle, 2026." },
         { src: "images/graphic/ahwon_langages.gif", caption: "《la trahison des langages》, 2025." },
         { src: "images/graphic/k_heritage.webp", caption: "《한옥살림》, 2025." },
-        { src: "images/graphic/kafka.webp", caption: "Franz Kafka, 2023." },
+        { src: "images/graphic/kafka.webp", caption: "franz kafka, 2023." },
         { src: "images/graphic/tirano.webp", caption: "《따오기, 눈 오는 서울, 건축가의 의자》, 2022." },
         { src: "images/graphic/bat.webp", caption: "福, 2021." },
         { src: "images/graphic/covid.webp", caption: "covid-19, 2020." },
         { src: "images/graphic/typo2017.webp", caption: "typography project, 2017.", break: true },
         { src: "images/graphic/ho.webp", caption: "ho workshop, brand identity, 2020.", size: 2 },
-        { src: "images/graphic/type.webp", caption: "Type, lettering, 2026.", size: 2, break: true },
+        { src: "images/graphic/type.webp", caption: "type, lettering, 2026.", size: 2, break: true },
         { src: "images/graphic/mobydicktitle.webp", caption: "〈백경, moby dick〉, title design, 2026.", size: 1.5 },
         { src: "images/graphic/amnesty.webp", caption: "〈당신에게 닿을지도 몰라〉, title design, 2025.", size: 2 },
         { src: "images/graphic/woriginal.webp", caption: "(watcha original) 〈인사이드 리릭스〉, title design, 2022.", size: 1.5, break: true },
