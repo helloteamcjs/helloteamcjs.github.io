@@ -157,6 +157,7 @@ export const WORKS_DATA = {
         { src: "images/painting/portrait-2.webp", caption: "초상화, 2017, 캔버스에 유채, -.", size: 1.5 }
     ],
     graphic: [
+        { src: "images/graphic/redsheep.gif", caption: "丁未, 2026." },
         { src: "images/graphic/calendar.webp", caption: "2027 calendar, 2026." },
         { src: "images/graphic/codeup.gif", caption: "《code up》, 2026." },
         { src: "images/graphic/openschool.gif", caption: "《서울과학기술대학교 오픈스쿨》, 2026." },
