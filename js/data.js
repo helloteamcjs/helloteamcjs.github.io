@@ -210,11 +210,12 @@ export const WORKS_DATA = {
         }
     ],
     construct: [
-        { src: "images/construct/type.webp", caption: "살아 있는 글자, 2026.<br>co-worker: 구정민" },
-        { src: "images/construct/kim-2.webp", caption: "김양숙, 金良淑, kimyangsook, 2026." },
-        { src: "images/construct/pipe.webp", caption: "언어의 배반, 2025." },
-        { src: "images/construct/munjado_ajy.webp", caption: "문자조형, 2024.<br>co-worker: 안지용" },
-        { src: "images/construct/activeform.webp", caption: "active form, 2022." }
+        { src: "images/construct/openbanner.webp", caption: "《서울과학기술대학교 오픈스쿨》 걸개 디자인, 2026." },
+        { src: "images/construct/type.webp", caption: "〈살아 있는 글자〉, 2026.<br>co-worker: 구정민" },
+        { src: "images/construct/kim-2.webp", caption: "〈김양숙, 金良淑, kimyangsook〉, 2026." },
+        { src: "images/construct/pipe.webp", caption: "〈언어의 배반〉, 2025." },
+        { src: "images/construct/munjado_ajy.webp", caption: "〈문자조형〉, 2024.<br>co-worker: 안지용" },
+        { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022." }
     ],
     show: [
         { src: "images/show/ahwon.webp", caption: "2025, 《la trahison des langages》, 갤러리 아원, 서울." },
