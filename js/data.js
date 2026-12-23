@@ -210,6 +210,7 @@ export const WORKS_DATA = {
         }
     ],
     construct: [
+        { src: "images/construct/openbanner.webp", caption: "《서울과학기술대학교 오픈스쿨》, 걸개 디자인, 2026." },
         { src: "images/construct/type.webp", caption: "〈살아 있는 글자〉, 2026.<br>co-worker: 구정민" },
         { src: "images/construct/kim-2.webp", caption: "〈김양숙, 金良淑, kimyangsook〉, 2026." },
         { src: "images/construct/pipe.webp", caption: "〈언어의 배반〉, 2025." },
@@ -217,6 +218,7 @@ export const WORKS_DATA = {
         { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022." }
     ],
     show: [
+        { src: "images/show/moksan.webp", caption: "2026, 《code up》, 서울과학기술대학교 목산 갤러리, 서울." },
         { src: "images/show/ahwon.webp", caption: "2025, 《la trahison des langages》, 갤러리 아원, 서울." },
         { src: "images/show/corner.webp", caption: "2024, 《ㅎkㄱr》, 코너 갤러리, 서울." },
         { src: "images/show/versi.webp", caption: "2023, 《monolog》, 벗이 미술관, 용인." }
