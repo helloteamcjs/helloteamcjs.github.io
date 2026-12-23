@@ -93,12 +93,18 @@ const scene = new THREE.Scene();
 scene.background = new THREE.Color(0xffffff);
 const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
 
-const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance", alpha: true });
-currentRenderer = renderer;
-renderer.setPixelRatio(window.devicePixelRatio);
-renderer.setSize(window.innerWidth, window.innerHeight);
-renderer.sortObjects = true;
-document.body.appendChild(renderer.domElement);
+// WebGL을 쓸 수 없는 환경에서도 스크립트가 멈추지 않도록 예외 처리
+let renderer = null;
+try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance", alpha: true });
+    currentRenderer = renderer;
+    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.sortObjects = true;
+    document.body.appendChild(renderer.domElement);
+} catch (e) {
+    console.warn('WebGL을 사용할 수 없어 기본 메뉴를 표시합니다.', e);
+}
 
 function initSystem() {
     circleTexture = createCircleTexture();
@@ -253,9 +259,34 @@ function animate() {
     renderer.render(scene, camera);
 }
 
+// WebGL 실패 시 표시하는 대체 메뉴
+function showFallbackMenu() {
+    const nav = document.createElement('nav');
+    nav.style.cssText = 'position:fixed; inset:0; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; background:#fff;';
+
+    Object.entries(MODAL_MAP).forEach(([name, target]) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = name;
+        button.style.cssText = `border:0; background:none; cursor:pointer; font:20px "nanumgothiccoding", monospace; color:${COLOR_BLUE};`;
+        button.addEventListener('click', () => window.openModal?.(target));
+        nav.appendChild(button);
+    });
+
+    document.body.appendChild(nav);
+}
+
 async function startApp() {
     try { await document.fonts.load('1rem "nanumgothiccoding"'); } catch (e) { }
-    document.getElementById('loading').style.opacity = 0;
+    const loading = document.getElementById('loading');
+
+    if (!renderer) {
+        if (loading) loading.style.display = 'none';
+        showFallbackMenu();
+        return;
+    }
+
+    if (loading) loading.style.opacity = 0;
     initSystem();
     openingStartTime = Date.now();
     animate();
@@ -263,6 +294,7 @@ async function startApp() {
 }
 
 window.addEventListener('resize', () => {
+    if (!renderer) return;
     camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
