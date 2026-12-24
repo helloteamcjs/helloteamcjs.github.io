@@ -165,7 +165,7 @@ export const WORKS_DATA = {
         { src: "images/graphic/sds.webp", caption: "《salon de séochon》, 2026." },
         { src: "images/graphic/wrdr.gif", caption: "쓰기와 그리기, 2026." },
         { src: "images/graphic/mobydick.webp", caption: "〈백경〉, 2026." },
-        { src: "images/graphic/pungnyu.webp", caption: "《풍류의 정원》, 2026." },
+        { src: "images/graphic/pungnyu.webp", caption: "《풍류의 정원》, 2026.<br>artwork: 나난" },
         { src: "images/graphic/redhorse.webp", caption: "丙午, 2026." },
         { src: "images/graphic/circlelovestriangle.webp", caption: "circle loves triangle, 2026." },
         { src: "images/graphic/ahwon_langages.gif", caption: "《la trahison des langages》, 2025." },
