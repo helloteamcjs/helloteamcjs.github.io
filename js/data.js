@@ -174,7 +174,7 @@ export const WORKS_DATA = {
         { src: "images/graphic/tirano.webp", caption: "《따오기, 눈 오는 서울, 건축가의 의자》, 2022." },
         { src: "images/graphic/bat.webp", caption: "福, 2021." },
         { src: "images/graphic/covid.webp", caption: "covid-19, 2020." },
-        { src: "images/graphic/typo2017.webp", caption: "typography project, 2017.", break: true },
+        { src: "images/graphic/typo2017.webp", caption: "typography project, 2017.<br>advisory: prof. 서기흔", break: true },
         { src: "images/graphic/ho.webp", caption: "ho workshop, brand identity, 2020.", size: 2 },
         { src: "images/graphic/type.webp", caption: "type, lettering, 2026.", size: 2, break: true },
         { src: "images/graphic/mobydicktitle.webp", caption: "〈백경, moby dick〉, title design, 2026.", size: 1.5 },
@@ -188,33 +188,33 @@ export const WORKS_DATA = {
     video: [
         { id: "Bgc2LRhFF8o", caption: "국제앰네스티: 당신에게 닿을지도 몰라, 타이틀 디자인, 오프닝 시퀀스 제작, 2026.", type: "auto", start: 0, end: 15 },
         { id: "QggYIA_DFVk", caption: "문자조형(작품 제작 과정 기록), 영상 촬영과 제작, 2024.", type: "auto" },
-        { id: "hl3ztDgjXzo", caption: "블루메 미술관: blume table, 영상 편집, 2022.", type: "auto" },
-        { id: "fH7AvIuMuyo", caption: "포스코: posco playlist_colde, 영상 편집, 2023.", type: "thumb" },
-        { id: "KAMuP1_MOks", caption: "eyes of designer, 영상 촬영과 제작, 2024.", type: "auto" }
+        { id: "hl3ztDgjXzo", caption: "블루메 미술관: blume table, 영상 편집, 2022.<br>direction: 김혜원, 정진수", type: "auto" },
+        { id: "fH7AvIuMuyo", caption: "포스코: posco playlist_colde, 영상 편집, 2023.<br>direction: 김혜원, 정진수", type: "thumb" },
+        { id: "KAMuP1_MOks", caption: "eyes of designer, 영상 촬영과 제작, 2024.<br>advisory: prof. 오영재", type: "auto" }
     ],
     web: [
         {
             src: "images/web/type.webp",
-            caption: "활자, movable type (typography workshop), 2026.<br>co-worker: google gemini",
+            caption: "활자, movable type (typography workshop), 2026.",
             url: "https://chungjinsung.com/movabletype/"
         },
         {
             src: "images/web/time.webp",
-            caption: "do you have the time? (손목 시계 문자판 가독성과 판독성 비교 실험), 2024.<br>co-worker: 이경미",
+            caption: "do you have the time? (손목 시계 문자판 가독성과 판독성 비교 실험), 2024.<br>web-divelopment: 이경미<br>advisory: prof. 이병학",
             url: "https://doyouhavethetime.vercel.app/"
         },
         {
             src: "images/web/thisweb.webp",
-            caption: "당신이 보고 있는 것, 2026.<br>co-worker: google gemini",
+            caption: "당신이 보고 있는 것, 2026.",
             url: "https://chungjinsung.com/"
         }
     ],
     construct: [
-        { src: "images/construct/openbanner.webp", caption: "걸개 디자인, 《서울과학기술대학교 오픈스쿨》, 2026." },
-        { src: "images/construct/type.webp", caption: "〈살아 있는 글자〉, 2026.<br>co-worker: 구정민" },
-        { src: "images/construct/kim-2.webp", caption: "〈김양숙, 金良淑, kimyangsook〉, 2026." },
+        { src: "images/construct/openbanner.webp", caption: "걸개 디자인, 《서울과학기술대학교 오픈스쿨》, 2026.<br>advisory: prof. 노준구" },
+        { src: "images/construct/type.webp", caption: "〈살아 있는 글자〉, 2026.<br>production: 구정민" },
+        { src: "images/construct/kim-2.webp", caption: "〈김양숙, 金良淑, kimyangsook〉, 2026.<br>advisory: prof. 노준구" },
         { src: "images/construct/pipe.webp", caption: "〈언어의 배반〉, 2025." },
-        { src: "images/construct/munjado_ajy.webp", caption: "〈문자조형〉, 2024.<br>co-worker: 안지용" },
+        { src: "images/construct/munjado_ajy.webp", caption: "〈문자조형〉, 2024.<br>production: 안지용" },
         { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022." }
     ],
     show: [
