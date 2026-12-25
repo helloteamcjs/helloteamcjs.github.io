@@ -20,7 +20,7 @@ export const WORKS_DATA = {
 
             2012-2018
             가천대학교, 성남,
-            시각디자인과 학사.`,
+            시각디자인 미술학사.`,
         exhibition: `2026
             《code up》
             서울과학기술대학교 목산 갤러리, 서울.
@@ -39,7 +39,7 @@ export const WORKS_DATA = {
 
             2021
             《concept 2021》,
-            CICA 미술관, 김포.
+            cica 미술관, 김포.
             《cjs mini show at cafe apricot》,
             살구다방, 서울.
 
@@ -186,11 +186,11 @@ export const WORKS_DATA = {
         { src: "images/graphic/goindol.webp", caption: "진달래섬 고인돌, key visual, 2020.", size: 1.5 }
     ],
     video: [
-        { id: "Bgc2LRhFF8o", caption: "국제앰네스티: 당신에게 닿을지도 몰라, 타이틀 디자인, 오프닝 시퀀스 제작, 2026.", type: "auto", start: 0, end: 15 },
-        { id: "QggYIA_DFVk", caption: "문자조형(작품 제작 과정 기록), 영상 촬영과 제작, 2024.", type: "auto" },
-        { id: "hl3ztDgjXzo", caption: "블루메 미술관: blume table, 영상 편집, 2022.<br>direction: 김혜원, 정진수", type: "auto" },
-        { id: "fH7AvIuMuyo", caption: "포스코: posco playlist_colde, 영상 편집, 2023.<br>direction: 김혜원, 정진수", type: "thumb" },
-        { id: "KAMuP1_MOks", caption: "eyes of designer, 영상 촬영과 제작, 2024.<br>advisory: prof. 오영재", type: "auto" }
+        { id: "Bgc2LRhFF8o", caption: "타이틀 디자인, 오프닝 시퀀스 제작, 〈당신에게 닿을지도 몰라〉, 2026.", type: "auto", start: 0, end: 15 },
+        { id: "QggYIA_DFVk", caption: "영상 촬영과 제작, 〈문자조형〉, 2024.", type: "auto" },
+        { id: "hl3ztDgjXzo", caption: "영상 편집, 〈blume table〉, 2022.<br>direction: 김혜원, 정진수", type: "auto" },
+        { id: "fH7AvIuMuyo", caption: "영상 편집, 〈posco playlist_colde〉, 2023.<br>direction: 김혜원, 정진수", type: "thumb" },
+        { id: "KAMuP1_MOks", caption: "영상 촬영과 제작, 〈eyes of designer〉, 2024.<br>advisory: prof. 오영재", type: "auto" }
     ],
     web: [
         {
