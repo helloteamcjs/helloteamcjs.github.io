@@ -188,9 +188,9 @@ export const WORKS_DATA = {
     video: [
         { id: "Bgc2LRhFF8o", caption: "타이틀 디자인, 오프닝 시퀀스 제작, 〈당신에게 닿을지도 몰라〉, 2026.", type: "auto", start: 0, end: 15 },
         { id: "QggYIA_DFVk", caption: "영상 촬영과 제작, 〈문자조형〉, 2024.", type: "auto" },
-        { id: "hl3ztDgjXzo", caption: "영상 편집, 〈blume table〉, 2022.<br>direction: 김혜원, 정진수", type: "auto" },
-        { id: "fH7AvIuMuyo", caption: "영상 편집, 〈posco playlist_colde〉, 2023.<br>direction: 김혜원, 정진수", type: "thumb" },
-        { id: "KAMuP1_MOks", caption: "영상 촬영과 제작, 〈eyes of designer〉, 2024.<br>advisory: prof. 오영재", type: "auto" }
+        { id: "KAMuP1_MOks", caption: "영상 촬영과 제작, 〈eyes of designer〉, 2024.<br>advisory: prof. 오영재", type: "auto" },
+        { id: "fH7AvIuMuyo", caption: "영상 편집, 〈posco playlist_colde〉, 2023.<br>direction: 정진수", type: "thumb" },
+        { id: "hl3ztDgjXzo", caption: "영상 편집, 〈blume table〉, 2022.<br>direction: 김혜원, 정진수", type: "auto" }
     ],
     web: [
         {
@@ -215,7 +215,7 @@ export const WORKS_DATA = {
         { src: "images/construct/kim-2.webp", caption: "〈김양숙, 金良淑, kimyangsook〉, 2026.<br>advisory: prof. 노준구" },
         { src: "images/construct/pipe.webp", caption: "〈언어의 배반〉, 2025." },
         { src: "images/construct/munjado_ajy.webp", caption: "〈문자조형〉, 2024.<br>production: 안지용" },
-        { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022." }
+        { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022.<br>production: 김연수, 박은신" }
     ],
     show: [
         { src: "images/show/moksan.webp", caption: "2026, 《code up》, 서울과학기술대학교 목산 갤러리, 서울." },
