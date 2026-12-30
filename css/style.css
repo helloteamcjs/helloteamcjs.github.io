@@ -418,7 +418,16 @@ a {
 }
 
 .modal-name {
-    top: 80px;
+    top: 60px;
+    /* 80px → 60px */
+}
+
+@media (max-width: 600px) {
+    .modal-name {
+        top: 40px;
+    }
+
+    /* 60px → 40px */
 }
 
 @media (max-width: 600px) {
