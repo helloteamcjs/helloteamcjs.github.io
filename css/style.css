@@ -404,3 +404,32 @@ a {
         right: 20px;
     }
 }
+
+/* 버튼 행간을 20px 단위에 맞춤 */
+.top-email,
+.modal-close {
+    line-height: 20px;
+}
+
+/* 현재 위치 버튼: close 아래에 배치 */
+.top-email,
+.modal-close {
+    line-height: 20px;
+}
+
+.modal-name {
+    top: 80px;
+}
+
+@media (max-width: 600px) {
+    .modal-name {
+        top: 60px;
+    }
+}
+
+@media (max-width: 600px) {
+    .modal::after {
+        top: 60px;
+        right: 20px;
+    }
+}

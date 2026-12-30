@@ -128,3 +128,12 @@ const d = new Date(document.lastModified);
 const pad = n => String(n).padStart(2, '0');
 document.getElementById('updated').textContent =
     `${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())}.${pad(d.getHours())}:${pad(d.getMinutes())}`;
+
+// 현재 위치 버튼 (close와 같은 기능)
+document.querySelectorAll('.modal').forEach(modal => {
+    const btn = document.createElement('button');
+    btn.className = 'modal-close modal-name';
+    btn.textContent = modal.id.replace('-modal', '');
+    btn.addEventListener('click', () => window.closeModal(modal.id));
+    modal.appendChild(btn);
+});
