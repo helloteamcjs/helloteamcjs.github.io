@@ -149,7 +149,7 @@ export const WORKS_DATA = {
         { src: "images/painting/17.webp", caption: "17, 2020, 한지에 분채, 29.7*21cm." },
         { src: "images/painting/20.webp", caption: "20, 2020, 한지에 분채, 29.7*21cm.", break: true },
         { src: "images/painting/1.webp", caption: "1, 2020, 한지에 분채, 판넬 배접, 27.5*35cm.", size: 1.5 },
-        { src: "images/painting/10.webp", caption: "10, 2020, 한지에 분채, 판넬 배접 27.5*19.3cm.", break: true },
+        { src: "images/painting/10.webp", caption: "10, 2020, 한지에 분채, 판넬 배접, 27.5*19.3cm.", break: true },
         { src: "images/painting/stilllife-7.webp", caption: "untitled, 2020, 한지에 분채, 판넬 배접, -." },
         { src: "images/painting/stilllife-6.webp", caption: "untitled, 2020, 한지에 분채, 판넬 배접, -.", size: 1.5 },
         { src: "images/painting/stilllife-5.webp", caption: "untitled, 2020, 한지에 분채, 판넬 배접, -." },
@@ -200,7 +200,7 @@ export const WORKS_DATA = {
         },
         {
             src: "images/web/time.webp",
-            caption: "do you have the time? (손목 시계 문자판 가독성과 판독성 비교 실험), 2024.<br>web-divelopment: 이경미<br>advisory: prof. 이병학",
+            caption: "do you have the time? (손목 시계 문자판 가독성과 판독성 비교 실험), 2024.<br>web-development: 이경미<br>advisory: prof. 이병학",
             url: "https://doyouhavethetime.vercel.app/"
         },
         {

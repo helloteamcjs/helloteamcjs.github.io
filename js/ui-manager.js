@@ -50,7 +50,7 @@ const UIManager = {
     renderContent(key) {
         const container = document.getElementById(`${key}-render`);
         if (!container) return;
-        const footerHtml = `<div class="modal-footer">© 2026 chungjinsung</div>`;
+        const footerHtml = `<div class="modal-footer">© 2027 chungjinsung</div>`;
         let contentHtml = '';
 
         if (key === 'profile') {
@@ -92,10 +92,19 @@ const UIManager = {
                 } else if (f.tagName === 'IFRAME') f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
             });
         }, { root: document.getElementById('video-scroll-container'), threshold: 0.6 });
-        document.querySelectorAll('.auto-video').forEach(v => observer.observe(v));
+        document.querySelectorAll('.auto-video').forEach(v => {
+            v.addEventListener('load', () => { observer.unobserve(v); observer.observe(v); }, { once: true });
+            observer.observe(v);
+        });
     }
 };
 
 window.openModal = (name) => UIManager.openModal(name);
 window.closeModal = (id) => UIManager.closeModal(id);
 UIManager.init();
+
+// 사이트가 마지막으로 배포된 시각 표시
+const d = new Date(document.lastModified);
+const pad = n => String(n).padStart(2, '0');
+document.getElementById('updated').textContent =
+    `${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())}.${pad(d.getHours())}:${pad(d.getMinutes())}`;

@@ -156,7 +156,11 @@ function initSystem() {
 }
 
 function setupInteractions() {
+    let downOnCanvas = false;
+
     window.addEventListener('pointerdown', (e) => {
+        downOnCanvas = e.target === renderer.domElement;
+        if (!downOnCanvas) return;
         if (document.querySelector('canvas').classList.contains('modal-active')) return;
         if (isOpening) { isOpening = false; camera.position.z = FINAL_CAM_Z; }
         mouseDownPosition = { x: e.clientX, y: e.clientY };
@@ -193,6 +197,8 @@ function setupInteractions() {
     });
 
     window.addEventListener('pointerup', (e) => {
+        if (!downOnCanvas) return;
+        downOnCanvas = false;
         if (document.querySelector('canvas').classList.contains('modal-active')) return;
         const finalDist = Math.hypot(e.clientX - mouseDownPosition.x, e.clientY - mouseDownPosition.y);
         if (!isDragging && finalDist < CLICK_THRESHOLD) {
@@ -286,7 +292,7 @@ async function startApp() {
         return;
     }
 
-    if (loading) loading.style.opacity = 0;
+    if (loading) loading.style.display = 'none';
     initSystem();
     openingStartTime = Date.now();
     animate();
