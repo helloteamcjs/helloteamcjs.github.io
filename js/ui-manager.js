@@ -22,7 +22,7 @@ const UIManager = {
         }
 
         document.querySelectorAll('.modal-close').forEach(btn => {
-            btn.addEventListener('click', (e) => this.closeModal(e.target.dataset.modal));
+            btn.addEventListener('click', (e) => window.closeModal(e.target.dataset.modal));
         });
         window.onclick = (e) => { if (e.target.classList.contains('modal')) this.closeModal(e.target.id); };
     },
@@ -99,8 +99,28 @@ const UIManager = {
     }
 };
 
-window.openModal = (name) => UIManager.openModal(name);
-window.closeModal = (id) => UIManager.closeModal(id);
+const showFromHash = () => {
+    const name = location.hash.slice(1);
+    document.querySelectorAll('.modal.active').forEach(m => {
+        if (m.id !== `${name}-modal`) UIManager.closeModal(m.id);
+    });
+    const target = document.getElementById(`${name}-modal`);
+    if (target && !target.classList.contains('active')) UIManager.openModal(name);
+};
+window.openModal = (name) => {
+    history.pushState({ fromSite: true }, '', `#${name}`);
+    showFromHash();
+};
+window.closeModal = () => {
+    if (history.state?.fromSite) {
+        history.back();
+    } else {
+        history.replaceState(null, '', location.pathname);
+        showFromHash();
+    }
+};
+window.addEventListener('popstate', showFromHash);
+showFromHash();
 UIManager.init();
 
 // 사이트가 마지막으로 배포된 시각 표시
