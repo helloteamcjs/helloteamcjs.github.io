@@ -55,7 +55,7 @@ const UIManager = {
 
         if (key === 'profile') {
             const d = WORKS_DATA.profile;
-            contentHtml = `<div class="column column-list"><span class="blue">작가, 디자이너, 연구자 이력\npainter, designer, researcher cv</span>\n\n${d.cv}</div><div class="column column-list"><span class="blue">전시경력\nexhibition</span>\n\n${d.exhibition}</div><div class="column column-intro">${d.statement}</div>`;
+            contentHtml = `<div class="column column-list"><span class="blue">작가, 디자이너, 연구자 이력\npainter, designer, researcher cv</span>\n\n${d.cv}\n\n<span class="blue">저술\nwritings</span>\n\n${d.writings}</div><div class="column column-list"><span class="blue">전시경력\nexhibition</span>\n\n${d.exhibition}</div><div class="column column-intro">${d.statement}</div>`;
         } else {
             WORKS_DATA[key].forEach(item => {
                 if (key === 'video') {

@@ -46,6 +46,9 @@ export const WORKS_DATA = {
             2019
             《chungjinsung, cafe apricot》,
             살구다방, 서울.`,
+        writings: `2026
+            「타이포그래피의 이중 구조와 순환 구조」,
+            《글짜씨》 31호, 한국타이포그라피학회.`,
         statement: `
         
         
