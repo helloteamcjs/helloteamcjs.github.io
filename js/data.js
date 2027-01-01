@@ -178,14 +178,14 @@ export const WORKS_DATA = {
         { src: "images/graphic/bat.webp", caption: "福, 2021." },
         { src: "images/graphic/covid.webp", caption: "covid-19, 2020." },
         { src: "images/graphic/typo2017.webp", caption: "typography project, 2017.<br>advisory: prof. 서기흔", break: true },
-        { src: "images/graphic/ho.webp", caption: "브랜드 아이덴티티, ho workshop, 2020.", size: 2 },
+        { src: "images/graphic/ho.webp", caption: "브랜드 아이덴티티 디자인, ho workshop, 2020.", size: 2 },
         { src: "images/graphic/type.webp", caption: "레터링, type, 2026.", size: 2, break: true },
         { src: "images/graphic/mobydicktitle.webp", caption: "타이틀 디자인, 〈백경, moby dick〉, 2026.", size: 1.5 },
         { src: "images/graphic/amnesty.webp", caption: "타이틀 디자인, 〈당신에게 닿을지도 몰라〉, 2025.", size: 2 },
         { src: "images/graphic/woriginal.webp", caption: "타이틀 디자인, (watcha original) 〈인사이드 리릭스〉, 2022.", size: 1.5, break: true },
         { src: "images/graphic/hanok.webp", caption: "키비주얼 디자인, 한옥살림, 2025.", size: 1.5 },
-        { src: "images/graphic/corea.webp", caption: "브랜드 아이덴티티, corea espresso, 2024.", size: 2 },
-        { src: "images/graphic/bulgasari.webp", caption: "팀 그래픽, 불가사리, 2023.", size: 1.5 },
+        { src: "images/graphic/corea.webp", caption: "브랜드 아이덴티티 디자인, corea espresso, 2024.", size: 2 },
+        { src: "images/graphic/bulgasari.webp", caption: "팀 그래픽 디자인, 불가사리, 2023.", size: 1.5 },
         { src: "images/graphic/goindol.webp", caption: "키비주얼 디자인, 진달래섬 고인돌, 2020.", size: 1.5 }
     ],
     video: [
@@ -198,12 +198,12 @@ export const WORKS_DATA = {
     web: [
         {
             src: "images/web/type.webp",
-            caption: "활자, movable type (typography workshop), 2026.",
+            caption: "타이포그래피 워크샵, 〈활자, movable type〉, 2026.",
             url: "https://chungjinsung.com/movabletype/"
         },
         {
             src: "images/web/time.webp",
-            caption: "do you have the time? (손목 시계 문자판 가독성과 판독성 비교 실험), 2024.<br>web-development: 이경미<br>advisory: prof. 이병학",
+            caption: "손목시계 문자판 가독성과 판독성 비교 실험, 〈do you have the time?〉, 2024.<br>web-development: 이경미<br>advisory: prof. 이병학",
             url: "https://doyouhavethetime.vercel.app/"
         },
         {
