@@ -258,6 +258,8 @@ a {
     font-size: 0.85rem;
     line-height: 20px;
     /* [유닛 시스템] */
+    padding-top: 60px;
+    /* 3 units (제목 2줄 + 빈 줄 1줄) */
     white-space: pre-line;
     word-break: keep-all;
     overflow-wrap: break-word;
@@ -362,6 +364,12 @@ a {
 
     .profile-layout {
         grid-template-columns: 1fr !important;
+        gap: 20px;
+        /* [유닛 시스템] 1u (개행 1줄과 동일) */
+    }
+
+    .column-intro {
+        padding-top: 0;
     }
 
     .work-item.w2,
