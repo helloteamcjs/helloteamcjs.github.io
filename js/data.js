@@ -8,7 +8,6 @@ export const WORKS_DATA = {
             2024-
             서울과학기술대학교, 서울,
             시각디자인학 석・박사 과정.
-            typography lab.
 
             2022
             벗이 미술관, 용인,
