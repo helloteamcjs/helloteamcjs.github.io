@@ -22,7 +22,7 @@ export const WORKS_DATA = {
             가천대학교, 성남,
             시각디자인 미술학사.`,
         exhibition: `2026
-            《code up》
+            《code up》,
             서울과학기술대학교 목산 갤러리, 서울.
             
             2025
@@ -224,9 +224,9 @@ export const WORKS_DATA = {
         { src: "images/construct/activeform.webp", caption: "〈active form〉, 2022.<br>production: 김연수, 박은신" }
     ],
     show: [
-        { src: "images/show/moksan.webp", caption: "2026, 《code up》, 서울과학기술대학교 목산 갤러리, 서울." },
-        { src: "images/show/ahwon.webp", caption: "2025, 《la trahison des langages》, 갤러리 아원, 서울." },
-        { src: "images/show/corner.webp", caption: "2024, 《ㅎkㄱr》, 코너 갤러리, 서울." },
-        { src: "images/show/versi.webp", caption: "2023, 《monolog》, 벗이 미술관, 용인." }
+        { src: "images/show/moksan.webp", caption: "《code up》, 서울과학기술대학교 목산 갤러리, 서울, 2026." },
+        { src: "images/show/ahwon.webp", caption: "《la trahison des langages》, 갤러리 아원, 서울, 2025." },
+        { src: "images/show/corner.webp", caption: "《ㅎkㄱr》, 코너 갤러리, 서울, 2024." },
+        { src: "images/show/versi.webp", caption: "《monolog》, 벗이 미술관, 용인, 2023." }
     ]
 };
