@@ -21,6 +21,9 @@ export const WORKS_DATA = {
             2012-2018
             가천대학교, 성남,
             시각디자인 미술학사.`,
+        writings: `2026
+            「타이포그래피의 이중 구조와 순환 구조」,
+            《글짜씨》 31호, 한국타이포그라피학회.`,
         exhibition: `2026
             《code up》,
             서울과학기술대학교 목산 갤러리, 서울.
@@ -46,9 +49,6 @@ export const WORKS_DATA = {
             2019
             《chungjinsung, cafe apricot》,
             살구다방, 서울.`,
-        writings: `2026
-            「타이포그래피의 이중 구조와 순환 구조」,
-            《글짜씨》 31호, 한국타이포그라피학회.`,
         statement: `
         
         
