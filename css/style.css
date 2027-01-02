@@ -429,16 +429,3 @@ a {
 
     /* 60px → 40px */
 }
-
-@media (max-width: 600px) {
-    .modal-name {
-        top: 60px;
-    }
-}
-
-@media (max-width: 600px) {
-    .modal::after {
-        top: 60px;
-        right: 20px;
-    }
-}
