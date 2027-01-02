@@ -378,7 +378,8 @@ a {
 @media (max-width: 600px) {
     .sidebar {
         left: 20px;
-        top: 120px;
+        top: 100px;
+        /* 120px → 100px */
         width: 85%;
     }
 
