@@ -388,7 +388,8 @@ a {
     .web-content,
     .construct-content,
     .show-content {
-        padding: 120px 20px 0 20px;
+        padding: 100px 20px 0 20px;
+        /* 120px → 100px */
     }
 
     .modal-footer {
